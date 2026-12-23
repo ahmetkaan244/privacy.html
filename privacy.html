@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Altanorix — Gizlilik Politikası / Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #0D0F14;
+      --surface: #151922;
+      --border: #232A38;
+      --accent: #F59E0B;
+      --accent-soft: rgba(245, 158, 11, 0.14);
+      --text: #F8FAFC;
+      --muted: #94A3B8;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      line-height: 1.7;
+      padding: 24px 16px 64px;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 32px;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .brand-name {
+      font-size: 1.5rem;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      color: var(--text);
+    }
+
+    .brand-name span {
+      color: var(--accent);
+    }
+
+    .brand-sub {
+      font-size: 0.875rem;
+      color: var(--muted);
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 4px;
+      gap: 4px;
+    }
+
+    .lang-btn {
+      background: transparent;
+      border: none;
+      color: var(--muted);
+      font-size: 0.875rem;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 7px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .lang-btn.active {
+      background: var(--accent);
+      color: #0D0F14;
+    }
+
+    .lang-btn:hover:not(.active) {
+      color: var(--text);
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px;
+    }
+
+    h1 {
+      font-size: 1.75rem;
+      margin-bottom: 8px;
+      color: var(--text);
+    }
+
+    .updated {
+      display: inline-block;
+      font-size: 0.85rem;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 4px 10px;
+      border-radius: 6px;
+      margin-bottom: 24px;
+    }
+
+    h2 {
+      font-size: 1.15rem;
+      color: var(--accent);
+      margin-top: 28px;
+      margin-bottom: 10px;
+    }
+
+    p {
+      color: #CBD5E1;
+      margin-bottom: 12px;
+    }
+
+    ul {
+      margin: 8px 0 14px 20px;
+      color: #CBD5E1;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    footer {
+      margin-top: 32px;
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    @media (max-width: 600px) {
+      .card {
+        padding: 22px 18px;
+      }
+      h1 {
+        font-size: 1.45rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="brand-name">ALTAN<span>ORIX</span></div>
+        <div class="brand-sub">Games &amp; Software Studio</div>
+      </div>
+      <div class="lang-switch" role="tablist" aria-label="Language">
+        <button id="btn-tr" class="lang-btn active" onclick="setLang('tr')">Türkçe</button>
+        <button id="btn-en" class="lang-btn" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <!-- TÜRKÇE -->
+    <main id="content-tr" class="card">
+      <h1>Gizlilik Politikası</h1>
+      <div class="updated">Son Güncelleme: 23 Aralık 2026</div>
+
+      <p>
+        <strong>Altanorix</strong> tarafından geliştirilen ve Google Play Store veya diğer platformlar üzerinden sunulan tüm mobil oyunlar ve yazılım uygulamaları ("Uygulamalar") için geçerli olan bu Gizlilik Politikası, verilerinizin nasıl işlendiğini açıklar.
+      </p>
+
+      <h2>1. Toplanan Veriler</h2>
+      <p>
+        Altanorix uygulamaları gizliliğinize saygı duyar. Uygulamalarımız, siz açıkça paylaşmadığınız sürece adınız, e-posta adresiniz, telefon numaranız veya kesin konumunuz gibi kişisel olarak tanımlanabilir bilgileri doğrudan toplamaz ve sunucularımızda saklamaz.
+      </p>
+      <ul>
+        <li><strong>Yerel Depolama:</strong> Oyun ilerlemesi, yüksek skorlar, ayarlar ve uygulama tercihleri yalnızca kendi cihazınızda yerel olarak saklanır.</li>
+        <li><strong>Hata ve Performans Verileri:</strong> Uygulamaların kararlılığını artırmak amacıyla Google Play tarafından sağlanan anonim çökme raporları (crash logs) ve temel performans metrikleri işlenebilir.</li>
+      </ul>
+
+      <h2>2. Üçüncü Taraf Hizmetleri</h2>
+      <p>
+        Uygulamalarımız, dağıtım ve temel sistem işlevleri için Google Play Hizmetleri'ni kullanabilir. İlgili hizmetlerin kendi gizlilik politikaları geçerlidir:
+      </p>
+      <ul>
+        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Play Hizmetleri Gizlilik Politikası</a></li>
+      </ul>
+
+      <h2>3. Veri Güvenliği</h2>
+      <p>
+        Uygulamalarımız kişisel verilerinizi harici sunuculara aktarmadığı ve satmadığı için verileriniz cihazınızın kendi güvenlik mekanizmaları altında kalır. Uygulamayı cihazınızdan kaldırdığınızda yerel olarak tutulan veriler otomatik olarak silinir.
+      </p>
+
+      <h2>4. Çocukların Gizliliği</h2>
+      <p>
+        Uygulamalarımız 13 yaşın altındaki çocuklardan bilerek kişisel bilgi toplamaz. Bir çocuğun bize kişisel bilgi sağladığını fark ederseniz lütfen bizimle iletişime geçin; gerekli işlem derhal yapılacaktır.
+      </p>
+
+      <h2>5. Politika Değişiklikleri</h2>
+      <p>
+        Bu Gizlilik Politikası zaman zaman güncellenebilir. Değişiklikler bu sayfada yayınlandığı anda yürürlüğe girer.
+      </p>
+
+      <h2>6. İletişim</h2>
+      <p>
+        Gizlilik politikamız veya uygulamalarımız hakkında sorularınız için bizimle iletişime geçebilirsiniz:<br />
+        <strong>Geliştirici:</strong> Altanorix<br />
+        <strong>E-posta:</strong> <a href="mailto:altanorix@gmail.com">altanorix@gmail.com</a>
+      </p>
+    </main>
+
+    <!-- ENGLISH -->
+    <main id="content-en" class="card hidden">
+      <h1>Privacy Policy</h1>
+      <div class="updated">Last Updated: December 23, 2026</div>
+
+      <p>
+        This Privacy Policy explains how information is handled across all mobile games and software applications ("Apps") developed and published by <strong>Altanorix</strong> on Google Play Store and other platforms.
+      </p>
+
+      <h2>1. Information We Collect</h2>
+      <p>
+        Altanorix respects your privacy. Unless explicitly stated otherwise, our Apps do not directly collect, store, or sell personally identifiable information such as your name, email address, phone number, or precise location on our servers.
+      </p>
+      <ul>
+        <li><strong>Local Storage:</strong> Game progress, high scores, preferences, and app settings are stored locally on your device.</li>
+        <li><strong>Diagnostics &amp; Crash Reports:</strong> Anonymous crash logs and basic performance diagnostics provided by Google Play may be used to fix bugs and improve stability.</li>
+      </ul>
+
+      <h2>2. Third-Party Services</h2>
+      <p>
+        Our Apps may rely on Google Play Services for distribution and core functionality. These services operate under their own privacy policies:
+      </p>
+      <ul>
+        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Play Services Privacy Policy</a></li>
+      </ul>
+
+      <h2>3. Data Security &amp; Deletion</h2>
+      <p>
+        Because our Apps do not transmit or sell your personal data to external servers, your data remains protected by your device's built-in security. Uninstalling the app removes locally stored data from your device.
+      </p>
+
+      <h2>4. Children's Privacy</h2>
+      <p>
+        Our Apps do not knowingly collect personal information from children under the age of 13. If you believe a child has provided personal information, please contact us so we can promptly address it.
+      </p>
+
+      <h2>5. Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated revision date.
+      </p>
+
+      <h2>6. Contact Us</h2>
+      <p>
+        If you have any questions or suggestions about this Privacy Policy, please contact us:<br />
+        <strong>Developer:</strong> Altanorix<br />
+        <strong>Email:</strong> <a href="mailto:altanorix@gmail.com">altanorix@gmail.com</a>
+      </p>
+    </main>
+
+    <footer>
+      &copy; 2026 Altanorix. Tüm hakları saklıdır / All rights reserved.
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.getElementById('content-tr').classList.toggle('hidden', lang !== 'tr');
+      document.getElementById('content-en').classList.toggle('hidden', lang !== 'en');
+      document.getElementById('btn-tr').classList.toggle('active', lang === 'tr');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.documentElement.lang = lang;
+    }
+  </script>
+</body>
+</html>
